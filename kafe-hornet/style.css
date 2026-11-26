@@ -24,14 +24,17 @@ img {
   display: block;
 }
 
-.hero {display: flex; 
-flex-direction: row ;}
+.hero {
+  display: flex;
+  flex-direction: row;
+}
 
 .favoriter {
-display: flex;
-flex-direction: row;
-justify-content: space-between;
-gap:24px;}
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 24px;
+}
 
 .button {
   display: inline-block;
@@ -41,8 +44,9 @@ gap:24px;}
   border-radius: 8px;
   text-decoration: none;
 }
-.button:hover { background-color: #000000
-  color:#ffffff;}
+.button:hover {
+  background-color: #0000 color #ffffff;
+}
 
 nav ul {
   flex-direction: row;
@@ -54,7 +58,7 @@ nav ul {
 }
 nav a {
   text-decoration: none;
-  color: #2b2118
+  color: #2b2118;
 }
 nav a:hover {
   text-decoration: underline;
@@ -70,28 +74,26 @@ nav a:hover {
 }
 
 footer {
- display: flex; 
+  display: flex;
   background-color: #f1e8dc;
   color: #000000;
   padding: 12px 24px;
   display: flex;
   flex-direction: column;
-
 }
-.footer-columns { 
-  display: flex; 
+.footer-columns {
+  display: flex;
   flex-wrap: wrap;
   flex-direction: row;
-  gap:24px;
-} 
+  gap: 24px;
+}
 
-.footer-columns div{
+.footer-columns div {
   flex: 1;
 }
 .price {
   color: #b5502b;
   font-weight: bold;
-
 }
 
 header {
@@ -100,23 +102,36 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 0;
-border-bottom: 1px solid #e6dccf;
+  border-bottom: 1px solid #e6dccf;
 }
 header a {
   text-decoration: none;
-  color: #2B2118;
+  color: #2b2118;
 }
-header button { display: none;}
+header button {
+  display: none;
+}
 
 main:has(.good-to-know) {
   display: grid;
-grid-template-columns: 2fr 1fr;
-gap: 32px;
-align-items: start;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  align-items: start;
 }
-main:has(.good-to-know) >section:first-child {grid-column: 1/-1;}
+main:has(.good-to-know) > section:first-child {
+  grid-column: 1/-1;
+}
 
-@media (max-width:700px) {.card-row {flex-direction: row;}
-img{border-radius: 12px;}}
+@media (max-width: 700px) {
+  .card-row {
+    flex-direction: row;
+  }
+  img {
+    border-radius: 12px;
+  }
+}
 
-img{ max-width: 100%; height: auto;}
+img {
+  max-width: 100%;
+  height: auto;
+}
