@@ -1,8 +1,8 @@
 console.log("det går bra nu");
 
-const menuToggle = document.querySelector("menu-toggle");
+const menuToggle = document.querySelector("#menu-toggle");
 
-const mainNav = document.querySelector("main-nav");
+const mainNav = document.querySelector("#main-nav");
 
 menuToggle.addEventListener("click", function () {
   mainNav.classList.toggle("open");
