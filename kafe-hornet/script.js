@@ -1,3 +1,5 @@
+console.log("det går bra nu");
+
 const menuToggle = document.querySelector("menu-toggle");
 
 const mainNav = document.querySelector("main-nav");
