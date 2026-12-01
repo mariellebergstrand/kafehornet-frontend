@@ -1,9 +1,12 @@
-const menuToggle = document.querySelector("#menu-toggle");
+const menuToggle = document.querySelector("menu-toggle");
 
-const mainNav = document.querySelector("#main-nav");
+const mainNav = document.querySelector("main-nav");
 
-menuToggle.addEventlistener("click", function () {
+menuToggle.addEventListener("click", function () {
+  mainNav.classList.toggle("open");
   console.log("knappen klickad");
 });
 
-const bookingForm = document.querySelector("#booking-form");
+mainNav.classList.toggle("open");
+
+const bookingForm = document.querySelector("booking-form");
