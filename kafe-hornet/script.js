@@ -79,6 +79,26 @@ if (menuToggle && mainNav) {
         guestsError.classList.add("hidden");
         guestsInput.classList.remove("input-error");
       }
+
+      //om allt är rätt ifyllt
+      const timeInput = document.querySelector("#time");
+
+      if (formIsValid) {
+        bookingForm.classList.add("hidden");
+        confirmationBox.classList.remove("hidden");
+        confirmationBox.textContent =
+          "Tack" +
+          nameInput.value.trim() +
+          "Vi har tagit emot din bokning för" +
+          guestsInput.value +
+          "personer den" +
+          dateInput.value +
+          "kl";
+        timeInput.value +
+          "du får en bekräftelse på" +
+          emailInput.value.trim() +
+          ".";
+      }
     });
   }
 }
