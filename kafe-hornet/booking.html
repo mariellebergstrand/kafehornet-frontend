@@ -28,116 +28,112 @@
         </p>
       </section>
       <div class="booking-layout">
-      <section class="booking-section">
-        <form id="booking-form" novalidate>
-          <div class="form-group">
-            <label for="name">Namn</label>
-            <input type="text" id="name" name="name" required />
-            <span
-              class="error-message hidden"
-              id="name-error"
-              aria-live="polite"
-              >Fyll i ditt namn</span
-            >
-          </div>
-          <div class="form-group">
-            <label for="email">E-post</label>
-            <input type="email" id="email" name="email" required />
-            <span
-              class="error-message hidden"
-              id="email-error"
-              aria-live="polite"
-              >Fyll i giltig e-postadress</span
-            >
-          </div>
-          <div class="form-group">
-            <label for="date">Datum</label>
-            <input type="date" id="date" name="date" required />
-            <span
-              class="error-message hidden"
-              id="date-error"
-              aria-live="polite"
-              >Välj ett datum</span
-            >
-          </div>
-          <div class="form-group">
-            <label for="time">Tid</label>
-            <select name="time" id="time">
-              <option value="09:00">09:00</option>
-              <option value="10:00">10:00</option>
-              <option value="11:00">11:00</option>
-              <option value="12:00">12:00</option>
-              <option value="13:00">13:00</option>
-              <option value="14:00">14:00</option>
-              <option value="15:00">15:00</option>
-              <option value="16:00">16:00</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="guests">Antal personer</label>
-            <input
-              type="number"
-              id="guests"
-              name="guests"
-              min="1"
-              max="8"
-              required
-            />
-            <span
-              class="error-message hidden"
-              id="guests-error"
-              aria-live="polite"
-              >Ange 1-8 personer</span
-            >
-          </div>
-          <div class="form-group">
-            <label for="message"> Meddelande (frivilligt)</label>
-            <textarea id="message" name="message" rows="4"></textarea>
-          </div>
-          <button type="submit" class="button">Skicka bokning</button>
-        </form>
-        <p
-          id="form-feedback"
-          class="confirmation-box hidden"
-          aria-live="polite"
-        ></p>
-      </section>
-      <section class="good-to-know card">
-        <h2>Bra att veta</h2>
-        <ul>
-          <li>Bordet hålls i 15 minuter efter bokad tid.</li>
-          <li>vi har plats för barnstolar och plats för barnvagn.</li>
-          <li>Hundar är välkomna på uteserveringen</li>
-        </ul>
-        </div>
-      </section>
+        <section class="booking-section">
+          <form id="booking-form" novalidate>
+            <div class="form-group">
+              <label for="name">Namn</label>
+              <input type="text" id="name" name="name" required />
+              <span
+                class="error-message hidden"
+                id="name-error"
+                aria-live="polite"
+                >Fyll i ditt namn</span
+              >
+            </div>
+            <div class="form-group">
+              <label for="email">E-post</label>
+              <input type="email" id="email" name="email" required />
+              <span
+                class="error-message hidden"
+                id="email-error"
+                aria-live="polite"
+                >Fyll i giltig e-postadress</span
+              >
+            </div>
+            <div class="form-group">
+              <label for="date">Datum</label>
+              <input type="date" id="date" name="date" required />
+              <span
+                class="error-message hidden"
+                id="date-error"
+                aria-live="polite"
+                >Välj ett datum</span
+              >
+            </div>
+            <div class="form-group">
+              <label for="time">Tid</label>
+              <select name="time" id="time">
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guests">Antal personer</label>
+              <input
+                type="number"
+                id="guests"
+                name="guests"
+                min="1"
+                max="8"
+                required
+              />
+              <span
+                class="error-message hidden"
+                id="guests-error"
+                aria-live="polite"
+                >Ange 1-8 personer</span
+              >
+            </div>
+            <div class="form-group">
+              <label for="message"> Meddelande (frivilligt)</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="button">Skicka bokning</button>
+          </form>
+          <p
+            id="form-feedback"
+            class="confirmation-box hidden"
+            aria-live="polite"
+          ></p>
+        </section>
+        <section class="good-to-know card">
+          <h2>Bra att veta</h2>
+          <ul>
+            <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+            <li>vi har plats för barnstolar och plats för barnvagn.</li>
+            <li>Hundar är välkomna på uteserveringen</li>
+          </ul>
+        </section>
+      </div>
     </main>
 
     <footer>
       <div class="footer-columns">
         <div>
           <h3>Hitta hit</h3>
-          <p>
-            Hörngatan 12, 118 65 Stockholm.<br />
-            Två minuter från Mariatorgets tunnelbana.
-          </p>
+          <p>Hörngatan 12,</p>
+          <p>118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
         </div>
 
         <div>
           <h3>Öppettider</h3>
-          <p>
-            Måndag-Fredag 07.30-18.00.<br />
-            Lördag-Söndag 09.00-17.00
-          </p>
+          <p>Måndag-Fredag 07.30-18.00.</p>
+          <p>Lördag-Söndag 09.00-17.00.</p>
         </div>
 
         <div>
           <h3>Kontakt</h3>
           <p>
-            <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a
-            ><br />
-            08-12345678
+            <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
           </p>
+          <p>08-12345678</p>
         </div>
       </div>
       <p class="copyright">&copy; Kafé Hörnet 2026</p>
