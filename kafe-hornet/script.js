@@ -29,21 +29,26 @@ if (bookingForm) {
 
     if (nameInput.value.trim() ==="") {
       nameInput.classList.add("input-error");
-      nameError.textContent= "Fyll i ditt namn";
+      nameError.classList.remove("hidden");
       formIsValid= false;
 
     } 
     else {
       nameInput.classList.remove("input-error");
-      nameError.textContent="";
+      nameError.classList.add("hidden");
     }
 
     // kontrollera Epost
     const emailInput=document.querySelector("#email");
     const emailError= document.querySelector("#email-error");
 
-    if (emailInput.value.trim()==="")
+    if (emailInput.value.includes("@")) {
+      emailError.classList.add("hidden");
+      emailInput.classList.remove ("input-error");
+    } else {
+      emailError.classList.remove("hidden");
+      emailInput.classList.add("input-error");
+      formIsValid= false;
+    }
   });
 }
-
-
