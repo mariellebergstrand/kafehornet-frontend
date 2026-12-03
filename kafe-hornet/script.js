@@ -50,5 +50,18 @@ if (bookingForm) {
       emailInput.classList.add("input-error");
       formIsValid= false;
     }
+
+    //kontrollera datum
+    const dateInput= document.querySelector("#date");
+
+    if (dateInput.value === "") {
+      dateError.classList.remove("hidden");
+      dateInput.classList.add("input-error");
+      
+      formIsValid = false;
+    } else {
+      dateError.classList.add("hidden");
+      dateInput.classList.remove("input-error");
+    }
   });
 }
