@@ -53,6 +53,7 @@ if (bookingForm) {
 
     //kontrollera datum
     const dateInput= document.querySelector("#date");
+    const dateError= document.querySelector("#date-error");
 
     if (dateInput.value === "") {
       dateError.classList.remove("hidden");
@@ -63,5 +64,20 @@ if (bookingForm) {
       dateError.classList.add("hidden");
       dateInput.classList.remove("input-error");
     }
+
+    // kontrollera antal personer
+    const guestsInput= document.querySelector("#guests");
+    const guestsError= document.querySelector("guests-error");
+
+    if (guestsInput.value === "", guestsInput.value <1, guestsInput.value >8){
+      guestsError.classList.remove("hidden");
+      guestsInput.classList.add("input-error");
+
+      formIsValid= false;
+    } else {
+      guestsError.classList.add("hidden");
+      guestsInput.classList.remove("input-error");
+    }
+
   });
 }
