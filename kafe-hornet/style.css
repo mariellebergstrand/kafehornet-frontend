@@ -168,6 +168,7 @@ header a {
   color: #c0392b;
 }
 #form-feedback {
+  flex: 2;
   background-color: #5e7f5a;
   color: #ffffff;
   padding: 24px;

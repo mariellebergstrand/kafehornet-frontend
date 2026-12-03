@@ -87,15 +87,15 @@ if (menuToggle && mainNav) {
         bookingForm.classList.add("hidden");
         confirmationBox.classList.remove("hidden");
         confirmationBox.textContent =
-          "Tack" +
+          "Tack ," +
           nameInput.value.trim() +
-          "Vi har tagit emot din bokning för" +
+          ". Vi har tagit emot din bokning för " +
           guestsInput.value +
-          "personer den" +
+          " personer den " +
           dateInput.value +
-          "kl";
-        timeInput.value +
-          "du får en bekräftelse på" +
+          " kl " +
+          timeInput.value +
+          ". Du får en bekräftelse på " +
           emailInput.value.trim() +
           ".";
       }
