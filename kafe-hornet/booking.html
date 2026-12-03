@@ -39,7 +39,7 @@
             ></span>
           </div>
           <div class="form-group">
-            <label for="email"> e-post</label>
+            <label for="email">E-post</label>
             <input type="email" id="email" name="email" required />
             <span
               class="error-message"
@@ -58,12 +58,16 @@
           </div>
           <div class="form-group">
             <label for="time">Tid</label>
-            <input type="time" id="time" name="time" required />
-            <span
-              class="error-message"
-              id="time-error"
-              aria-live="polite"
-            ></span>
+            <select name="time" id="time">
+              <option value="09:00">09.00</option>
+              <option value="10:00">10.00</option>
+              <option value="11:00">11.00</option>
+              <option value="12:00">12.00</option>
+              <option value="13:00">13.00</option>
+              <option value="14:00">14.00</option>
+              <option value="15:00">15.00</option>
+              <option value="16:00">16.00</option>
+            </select>
           </div>
           <div class="form-group">
             <label for="guests">Antal personer</label>
@@ -87,12 +91,16 @@
           </div>
           <button type="submit" class="button">Skicka bokning</button>
         </form>
-        <p id="form-feedback" aria-live="polite"></p>
+        <p
+          id="form-feedback"
+          class="confirmation-box hidden"
+          aria-live="polite"
+        ></p>
       </section>
       <section class="good-to-know card">
         <h2>Bra att veta</h2>
         <ul>
-          <li>Bordet hålls i 15minuter efter bokad tid.</li>
+          <li>Bordet hålls i 15 minuter efter bokad tid.</li>
           <li>vi har plats för barnstolar och plats för barnvagn.</li>
           <li>Hundar är välkomna på uteserveringen</li>
         </ul>

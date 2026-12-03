@@ -4,11 +4,46 @@ const menuToggle = document.querySelector("#menu-toggle");
 
 const mainNav = document.querySelector("#main-nav");
 
+if (menuToggle && mainNav) {
 menuToggle.addEventListener("click", function () {
   mainNav.classList.toggle("open");
-  console.log("knappen klickad");
+
+  const isOpen =mainNav.classList.contains("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
 });
 
-mainNav.classList.toggle("open");
 
-const bookingForm = document.querySelector("booking-form");
+//Formulärkontroll booking.html
+const bookingForm = document.querySelector("#booking-form");
+const confirmationBox = document.querySelector("#form-feedback");
+
+if (bookingForm) {
+  bookingForm.addEventListener("submit", function (event) {
+    event.preventDefault(); //hindrar sidan från att laddas om.
+
+    let formIsValid=true; 
+
+    //kontrollera namn
+    const nameInput=document.querySelector("#name");
+    const nameError =document.querySelector("#name-error");
+
+    if (nameInput.value.trim() ==="") {
+      nameInput.classList.add("input-error");
+      nameError.textContent= "Fyll i ditt namn";
+      formIsValid= false;
+
+    } 
+    else {
+      nameInput.classList.remove("input-error");
+      nameError.textContent="";
+    }
+
+    // kontrollera Epost
+    const emailInput=document.querySelector("#email");
+    const emailError= document.querySelector("#email-error");
+
+    if (emailInput.value.trim()==="")
+  });
+}
+
+
