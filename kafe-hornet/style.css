@@ -132,19 +132,23 @@ header a {
   color: #2b2118;
 }
 
-main:has(.good-to-know) {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
+.booking-layout {
+  display: flex;
+  flex-direction: row;
   gap: 32px;
-  align-items: start;
+  align-items: flex-start;
 }
-main:has(.good-to-know) > section:first-child {
-  grid-column: 1/-1;
+
+.booking-section {
+  flex: 2;
+}
+.good-to-know {
+  flex: 1;
 }
 
 @media (max-width: 700px) {
-  .card-row {
-    flex-direction: row;
+  #main-nav {
+    display: none;
   }
   img {
     border-radius: 12px;
