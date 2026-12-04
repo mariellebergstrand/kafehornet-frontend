@@ -83,6 +83,13 @@ nav a.active {
   width: 100%;
   margin-top: 1rem;
 }
+
+.footer-columns {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
 @media (min-width: 700px) {
   #menu-toggle {
     display: none;
@@ -98,17 +105,12 @@ nav a.active {
 
 footer {
   display: flex;
+  width: 100%;
+  box-sizing: border-box;
   background-color: #f1e8dc;
   color: #000000;
   padding: 12px 24px;
-  display: flex;
   flex-direction: column;
-}
-.footer-columns {
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: row;
-  gap: 24px;
 }
 
 .footer-columns div {
@@ -168,7 +170,10 @@ header a {
     display: none;
   }
 
-  .favoriter {
+  .favoriter,
+  .footer-columns,
+  .booking-layout,
+  .hero {
     flex-direction: column;
   }
 
