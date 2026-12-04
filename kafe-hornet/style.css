@@ -119,6 +119,7 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  text-align: left;
   padding: 12px 0;
 }
 .price {
